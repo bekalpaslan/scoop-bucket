@@ -1,6 +1,6 @@
 {
     "version": "0.2.32",
-    "description": "Your prompt vocabulary, one hotkey away, in every window",
+    "description": "A prompt manager on a hotkey: paste prompts into any window",
     "homepage": "https://promptline.cc",
     "license": "MIT",
     "notes": "Promptline's own setup exe installed it for the current user under %LOCALAPPDATA%\\Promptline, and the app updates itself.",
